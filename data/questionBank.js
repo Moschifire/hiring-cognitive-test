@@ -1,613 +1,163 @@
 export const questionPool = [
-  // --- SET 1: NUMERICAL AGILITY & DATA ---
   {
     id: 1,
-    question: "If a student has an 82% average after 4 tests, what score do they need on the 5th test to raise their average to exactly 85%?",
-    options: ["88", "93", "97", "100"],
-    correct: "97"
+    question: "A store offers a 25% discount on an item originally priced at $80. If there is an additional 10% sales tax applied after the discount, what is the final price?",
+    options: ["$60.00", "$66.00", "$72.00", "$70.00"],
+    correct: "$66.00"
   },
   {
     id: 2,
-    question: "A textbook is on sale for 20% off. After the discount, it costs $48. What was the original price?",
-    options: ["$56", "$60", "$64", "$72"],
-    correct: "$60"
+    question: "Memo: \"Due to facility maintenance, Building A will be closed from March 15-17. Employees normally stationed in Building A should report to Building B during this period. Access badges will work in both locations. Direct questions to Facilities at ext. 4500.\" Where should Building A employees go during maintenance?",
+    options: ["They should work from home", "They should report to Building B", "They should call extension 4500 first", "They should wait for further instructions"],
+    correct: "They should report to Building B"
   },
   {
     id: 3,
-    question: "If 3 tutors can grade 45 papers in 2 hours, how many papers can 5 tutors grade in 3 hours?",
-    options: ["112.5", "125", "150", "180"],
-    correct: "112.5"
+    question: "Read this email excerpt: \"Please ensure all reports are submitted by EOD Friday. Late submissions will require manager approval and may delay project timelines.\" What is the primary purpose of this message?",
+    options: ["To threaten employees about consequences", "To set clear expectations and explain impacts", "To request manager approval for reports", "To announce a project delay"],
+    correct: "To set clear expectations and explain impacts"
   },
   {
     id: 4,
-    question: "A student spends 1/4 of their time on Math and 1/3 on Science. The remaining 2.5 hours are for English. How long is the total session?",
-    options: ["4 hours", "5 hours", "6 hours", "8 hours"],
-    correct: "6 hours"
+    question: "A recipe calls for flour and sugar in a ratio of 3:2. If you use 9 cups of flour, how many cups of sugar do you need?",
+    options: ["4 cups", "6 cups", "4.5 cups", "13.5 cups"],
+    correct: "6 cups"
   },
   {
     id: 5,
-    question: "Which number comes next: 3, 7, 15, 31, 63, ...?",
-    options: ["95", "112", "127", "128"],
-    correct: "127"
+    question: "Policy excerpt: \"Employees may work remotely up to 2 days per week with manager approval. Remote work requests must be submitted 48 hours in advance via the HR portal. Emergency remote work requests can be approved verbally but must be logged within 24 hours.\" If you need to work from home tomorrow due to a family emergency, what should you do?",
+    options: ["Submit a request via HR portal 48 hours in advance", "Get verbal approval from your manager and log it within 24 hours", "Work remotely without approval since it's an emergency", "Take a personal day instead"],
+    correct: "Get verbal approval from your manager and log it within 24 hours"
   },
   {
     id: 6,
-    question: "A train travels at 60 mph for 15 minutes. How many miles did it travel?",
-    options: ["10 miles", "15 miles", "20 miles", "25 miles"],
-    correct: "15 miles"
+    question: "Which sentence is most appropriate for professional communication? \"We need to discuss the client's concerns regarding...\"",
+    options: ["the stuff they complained about in their email", "all the problems they keep bothering us about", "the issues raised in their recent correspondence", "what they were mad about yesterday"],
+    correct: "the issues raised in their recent correspondence"
   },
   {
     id: 7,
-    question: "If x + y = 10 and x - y = 2, what is the value of x * y?",
-    options: ["12", "16", "24", "48"],
-    correct: "24"
+    question: "A map uses a scale of 1:50,000, meaning 1 cm on the map represents 50,000 cm in reality. If two cities are 7.5 cm apart on the map, what is the actual distance between them in kilometers?",
+    options: ["3.75 km", "37.5 km", "375 km", "7.5 km"],
+    correct: "3.75 km"
   },
   {
     id: 8,
-    question: "A student's score increased from 60 to 75. What is the percentage increase?",
-    options: ["15%", "20%", "25%", "30%"],
-    correct: "25%"
+    question: "Safety notice: \"When operating the machinery, always wear protective eyewear and gloves. The emergency stop button is located on the right side panel. In case of malfunction, press the emergency stop, step back from the machine, and notify your supervisor immediately. Do not attempt repairs yourself.\" What is the first action if the machine malfunctions?",
+    options: ["Notify your supervisor", "Step back from the machine", "Press the emergency stop button", "Check what needs repair"],
+    correct: "Press the emergency stop button"
   },
   {
     id: 9,
-    question: "What is the square root of 0.16?",
-    options: ["0.04", "0.4", "4", "0.004"],
-    correct: "0.4"
+    question: "Identify the sentence with a logical error:",
+    options: ["We will launch the product after completing all safety tests", "The deadline was extended because the team needed more time", "Since the meeting was cancelled, we still need to submit the report by Friday", "Customer satisfaction improved after we implemented the new system"],
+    correct: "Since the meeting was cancelled, we still need to submit the report by Friday"
   },
   {
     id: 10,
-    question: "A clock shows 3:15. What is the angle between the hour and minute hands?",
-    options: ["0°", "7.5°", "15°", "22.5°"],
-    correct: "7.5°"
+    question: "A paint mixture requires red and white paint in a proportion of 5:3. If you have 12 liters of white paint, how many liters of red paint do you need to maintain the correct proportion?",
+    options: ["7.2 liters", "15 liters", "20 liters", "36 liters"],
+    correct: "20 liters"
   },
-
-  // --- SET 2: VERBAL REASONING & LANGUAGE ---
   {
     id: 11,
-    question: "ANALOGY — 'Comparison' is to 'Analogy' as 'Teaching' is to:",
-    options: ["Curriculum", "Pedagogy", "Evaluation", "Student"],
-    correct: "Pedagogy"
+    question: "Training announcement: \"All staff must complete the new data privacy training by June 30th. The course takes approximately 90 minutes and is available on the learning portal. Completion certificates will be automatically sent to your manager. Staff who do not complete training by the deadline will have system access restricted until training is finished.\" What happens if training is not completed by June 30th?",
+    options: ["You must retake the entire course", "Your manager will receive a notification", "Your system access will be restricted", "You will be required to attend in-person training"],
+    correct: "Your system access will be restricted"
   },
   {
     id: 12,
-    question: "Identify the synonym for 'Ephemeral':",
-    options: ["Eternal", "Fleeting", "Substantial", "Transparent"],
-    correct: "Fleeting"
+    question: "Three machines working together can complete a job in 4 hours. If one machine breaks down, how long will it take the remaining two machines to complete the same job?",
+    options: ["6 hours", "8 hours", "5 hours", "12 hours"],
+    correct: "6 hours"
   },
   {
     id: 13,
-    question: "Which word is the 'odd one out'?",
-    options: ["Mitigate", "Alleviate", "Exacerbate", "Assuage"],
-    correct: "Exacerbate"
+    question: "A meeting room can be booked in 30-minute slots between 9 AM and 5 PM. If there are already bookings at 10:00-10:30, 11:30-12:30, and 2:00-3:00, what is the longest continuous time slot still available?",
+    options: ["90 minutes", "120 minutes", "60 minutes", "150 minutes"],
+    correct: "120 minutes"
   },
   {
     id: 14,
-    question: "Select the correctly spelled word:",
-    options: ["Accomodate", "Accommodate", "Acomodate", "Accommodat"],
-    correct: "Accommodate"
+    question: "Email from IT: \"Beginning Monday, all passwords must be changed to meet new security requirements: minimum 12 characters, at least one uppercase letter, one number, and one special character. Passwords expire every 90 days. Two-factor authentication is now mandatory for all remote access. Contact IT Help Desk at x2200 for assistance.\" What is NOT a new requirement?",
+    options: ["Passwords must have special characters", "Two-factor authentication for remote access", "Passwords must be at least 12 characters", "Passwords must be changed monthly"],
+    correct: "Passwords must be changed monthly"
   },
   {
     id: 15,
-    question: "Choose the word that best completes the sentence: 'The tutor's ______ explanation made the complex topic easy.'",
-    options: ["Ambiguous", "Lucid", "Verbose", "Redundant"],
-    correct: "Lucid"
+    question: "A solution contains water and concentrate in a ratio of 8:1. If you need 27 liters of the final solution, how many liters of concentrate should you use?",
+    options: ["3 liters", "2.7 liters", "3.375 liters", "4 liters"],
+    correct: "3 liters"
   },
   {
     id: 16,
-    question: "What is the antonym of 'Placid'?",
-    options: ["Calm", "Serene", "Turbulent", "Quiet"],
-    correct: "Turbulent"
+    question: "A car travels 240 kilometers in 3 hours. At this same rate, how far will it travel in 5 hours?",
+    options: ["360 km", "400 km", "420 km", "450 km"],
+    correct: "400 km"
   },
   {
     id: 17,
-    question: "Find the error: 'The group of students are going on a field trip.'",
-    options: ["The group", "students are", "going on", "No error"],
-    correct: "students are"
+    question: "If 12 workers can build a wall in 8 days, how many days would it take 16 workers to build the same wall, assuming they all work at the same rate?",
+    options: ["6 days", "10.67 days", "5.33 days", "4 days"],
+    correct: "6 days"
   },
   {
     id: 18,
-    question: "ANALOGY — 'Doctor' is to 'Diagnosis' as 'Tutor' is to:",
-    options: ["Medicine", "Assessment", "Textbook", "Graduation"],
-    correct: "Assessment"
+    question: "A recipe designed for 4 people requires 300g of pasta. How much pasta is needed if you want to serve 14 people while maintaining the same proportions?",
+    options: ["1,050g", "900g", "1,200g", "840g"],
+    correct: "1,050g"
   },
   {
     id: 19,
-    question: "Which of these words describes a person who speaks many languages?",
-    options: ["Polyglot", "Polygon", "Polygamy", "Polymath"],
-    correct: "Polyglot"
-  },
-  {
-    id: 20,
-    question: "Choose the correct preposition: 'The student was proficient ____ mathematics.'",
-    options: ["on", "at", "in", "with"],
-    correct: "in"
-  },
-
-  // --- SET 3: LOGICAL DEDUCTION ---
-  {
-    id: 21,
-    question: "If 'All A are B' and 'All B are C', then:",
-    options: ["All C are A", "Some C are not A", "All A are C", "No A is C"],
-    correct: "All A are C"
-  },
-  {
-    id: 22,
-    question: "If it rains, the grass gets wet. The grass is dry. Therefore:",
-    options: ["It rained", "It did not rain", "It might rain", "The sun is out"],
-    correct: "It did not rain"
-  },
-  {
-    id: 23,
-    question: "Which word does NOT belong in this list: Jupiter, Mars, Venus, Moon?",
-    options: ["Jupiter", "Mars", "Venus", "Moon"],
-    correct: "Moon"
-  },
-  {
-    id: 24,
-    question: "A is taller than B. C is shorter than A. Who is the tallest?",
-    options: ["A", "B", "C", "Cannot be determined"],
-    correct: "A"
-  },
-  {
-    id: 25,
-    question: "Complete the series: J, F, M, A, M, J, ...?",
-    options: ["S", "A", "J", "O"],
-    correct: "J"
-  },
-  {
-    id: 26,
-    question: "If 'TUTOR' is 1-2-1-3-4, what is 'ROTTUT'?",
-    options: ["4-3-1-1-2-1", "4-3-2-2-1-1", "3-4-1-1-2-1", "4-3-1-1-1-2"],
-    correct: "4-3-1-1-2-1"
-  },
-  {
-    id: 27,
-    question: "A student says: 'I always fail when I wear blue socks.' This is a:",
-    options: ["Logical necessity", "False correlation", "Syllogism", "Fact"],
-    correct: "False correlation"
-  },
-  {
-    id: 28,
-    question: "If today is Tuesday, what day was it 100 days ago?",
-    options: ["Sunday", "Monday", "Friday", "Saturday"],
-    correct: "Sunday"
-  },
-  {
-    id: 29,
-    question: "Which of the following is logically impossible?",
-    options: ["A round square", "A cold fire", "A silent shout", "All of the above"],
-    correct: "All of the above"
-  },
-  {
-    id: 30,
-    question: "If five cats can catch five mice in five minutes, how long for one cat to catch one mouse?",
-    options: ["1 minute", "5 minutes", "10 minutes", "25 minutes"],
-    correct: "5 minutes"
-  },
-
-  // --- SET 4: PEDAGOGICAL & TUTORING SCENARIOS ---
-  {
-    id: 31,
-    question: "A student writes: '8 + 2 × 5 = 50'. What is the error?",
-    options: ["Calculation", "Order of operations", "Reading", "Algebra"],
-    correct: "Order of operations"
-  },
-  {
-    id: 32,
-    question: "Which method is best for checking if a student truly understands a concept?",
-    options: ["Multiple choice", "Asking 'Do you get it?'", "Having them teach it back", "Reading the notes"],
-    correct: "Having them teach it back"
-  },
-  {
-    id: 33,
-    question: "What does 'Scaffolding' refer to in tutoring?",
-    options: ["Building a desk", "Temporary support for learning", "Testing a student", "Disciplining a student"],
-    correct: "Temporary support for learning"
-  },
-  {
-    id: 34,
-    question: "A student is frustrated and says 'I'm just not a math person.' This is a:",
-    options: ["Growth mindset", "Fixed mindset", "Logical conclusion", "Learning disability"],
-    correct: "Fixed mindset"
-  },
-  {
-    id: 35,
-    question: "What is the first step in the 'Gradual Release of Responsibility' model?",
-    options: ["Independent practice", "Guided practice", "Modeling (I do)", "Collaborative learning"],
-    correct: "Modeling (I do)"
-  },
-  {
-    id: 36,
-    question: "If a student confuses 'There', 'Their', and 'They're', they need help with:",
-    options: ["Homophones", "Antonyms", "Verbs", "Punctuation"],
-    correct: "Homophones"
-  },
-  {
-    id: 37,
-    question: "Which of these is a 'Metacognitive' skill?",
-    options: ["Memorizing dates", "Thinking about how you learn", "Adding fractions", "Writing fast"],
-    correct: "Thinking about how you learn"
-  },
-  {
-    id: 38,
-    question: "A student solves '3x = 12' and gets 'x = 9'. What did they do?",
-    options: ["Divided by 3", "Subtracted 3", "Added 3", "Multiplied by 3"],
-    correct: "Subtracted 3"
-  },
-  {
-    id: 39,
-    question: "The 'Zone of Proximal Development' refers to tasks that are:",
-    options: ["Too easy", "Too hard", "Possible with help", "Impossible"],
-    correct: "Possible with help"
-  },
-  {
-    id: 40,
-    question: "Which of the following is an open-ended question?",
-    options: ["Is 7 a prime number?", "Did you finish your homework?", "How did you reach that answer?", "What is 5x5?"],
-    correct: "How did you reach that answer?"
-  },
-
-  // --- SET 5: CONTINUED NUMERICAL & LOGIC ---
-  {
-    id: 41,
-    question: "A car travels 120 miles on 4 gallons of gas. How many gallons for 300 miles?",
-    options: ["8", "10", "12", "15"],
-    correct: "10"
-  },
-  {
-    id: 42,
-    question: "Which number is a prime number?",
-    options: ["51", "57", "61", "63"],
-    correct: "61"
-  },
-  {
-    id: 43,
-    question: "If a circle's radius is doubled, the area increases by a factor of:",
-    options: ["2", "4", "8", "16"],
-    correct: "4"
-  },
-  {
-    id: 44,
-    question: "Evaluate: 12 - 2 * (3 + 1)",
-    options: ["40", "4", "8", "32"],
-    correct: "4"
-  },
-  {
-    id: 45,
-    question: "A student reads 20 pages in 30 minutes. How long to read 100 pages?",
-    options: ["100 mins", "120 mins", "150 mins", "200 mins"],
-    correct: "150 mins"
-  },
-  {
-    id: 46,
-    question: "If 0.2x = 40, then x equals:",
-    options: ["20", "80", "200", "800"],
-    correct: "200"
-  },
-  {
-    id: 47,
-    question: "In a group of 30 students, 12 play sports. What is the ratio of athletes to non-athletes?",
-    options: ["2:3", "3:2", "2:5", "5:2"],
-    correct: "2:3"
-  },
-  {
-    id: 48,
-    question: "What is 15% of 200?",
-    options: ["20", "25", "30", "35"],
-    correct: "30"
-  },
-  {
-    id: 49,
-    question: "A cube has a side of 3cm. What is its volume?",
-    options: ["9", "18", "27", "81"],
-    correct: "27"
-  },
-  {
-    id: 50,
-    question: "Which is larger: 2/3 or 5/8?",
-    options: ["2/3", "5/8", "They are equal", "Cannot be compared"],
-    correct: "2/3"
-  },
-
-  // ... [Continuing for 51-100 with similar variety]
-  {
-    id: 51,
-    question: "The word 'Incessant' most nearly means:",
-    options: ["Occasional", "Constant", "Intermittent", "Quiet"],
-    correct: "Constant"
-  },
-  {
-    id: 52,
-    question: "Which sentence is grammatically correct?",
-    options: ["Whom is calling?", "Who is calling?", "Whose is calling?", "Whom's calling?"],
-    correct: "Who is calling?"
-  },
-  {
-    id: 53,
-    question: "A story that uses symbols to reveal a hidden meaning is an:",
-    options: ["Alliteration", "Allegory", "Allusion", "Altruism"],
-    correct: "Allegory"
-  },
-  {
-    id: 54,
-    question: "Identify the antonym of 'Archaic':",
-    options: ["Ancient", "Old", "Modern", "Obsolete"],
-    correct: "Modern"
-  },
-  {
-    id: 55,
-    question: "The 'subject' of a sentence is:",
-    options: ["The action", "The person performing the action", "The description", "The end"],
-    correct: "The person performing the action"
-  },
-  {
-    id: 56,
-    question: "If all dogs are mammals and all mammals are animals, are all animals dogs?",
-    options: ["Yes", "No", "Only some", "Depends on the dog"],
-    correct: "No"
-  },
-  {
-    id: 57,
-    question: "Which number is the 'odd one out': 1, 4, 9, 15, 25?",
-    options: ["4", "9", "15", "25"],
-    correct: "15"
-  },
-  {
-    id: 58,
-    question: "If Mary’s father has five daughters (Nana, Nene, Nini, Nono), what is the fifth daughter’s name?",
-    options: ["Nunu", "Nyny", "Mary", "Nana"],
-    correct: "Mary"
-  },
-  {
-    id: 59,
-    question: "What is the next number: 2, 6, 12, 20, 30, ...?",
-    options: ["36", "40", "42", "44"],
+    question: "What number comes next in this sequence? 2, 6, 12, 20, 30, ?",
+    options: ["40", "42", "36", "44"],
     correct: "42"
   },
   {
-    id: 60,
-    question: "If you flip a coin twice, what is the probability of getting two heads?",
-    options: ["1/2", "1/4", "1/3", "1/8"],
-    correct: "1/4"
+    id: 20,
+    question: "Review this sales data: Week 1: 120 units | Week 2: 115 units | Week 3: 125 units | Week 4: 118 units | Week 5: 130 units | Week 6: 122 units | Week 7: 135 units. Based on the pattern, what's the most likely range for Week 8?",
+    options: ["140-150 units", "125-135 units", "115-120 units", "150-160 units"],
+    correct: "125-135 units"
   },
   {
-    id: 61,
-    question: "A student says: 'I seed the birds.' This is an error in:",
-    options: ["Vocabulary", "Syntax", "Irregular verb conjugation", "Pronunciation"],
-    correct: "Irregular verb conjugation"
+    id: 21,
+    question: "Complete the pattern: ACE, BDF, CEG, ?",
+    options: ["DFH", "DEF", "CFH", "EFG"],
+    correct: "DFH"
   },
   {
-    id: 62,
-    question: "Which of Bloom's Taxonomy levels involves 'Creating'?",
-    options: ["Lowest", "Highest", "Middle", "Second level"],
-    correct: "Highest"
+    id: 22,
+    question: "In a quality control process, acceptable products follow this pattern: Weight: Even number | Color: Primary | Size: Multiple of 3. Which product should be REJECTED?",
+    options: [
+      "Weight: 24g, Color: Blue, Size: 9cm",
+      "Weight: 18g, Color: Red, Size: 12cm",
+      "Weight: 20g, Color: Green, Size: 8cm",
+      "Weight: 16g, Color: Yellow, Size: 6cm"
+    ],
+    correct: "Weight: 20g, Color: Green, Size: 8cm"
   },
   {
-    id: 63,
-    question: "A 'Socratic' method involves:",
-    options: ["Lecturing for 1 hour", "Asking series of guided questions", "Giving the answers immediately", "Silent reading"],
-    correct: "Asking series of guided questions"
+    id: 23,
+    question: "A warehouse has 5 loading docks in a row (A, B, C, D, E). Dock C is in the middle. Dock A is not next to Dock E. If Dock B is second from the left, where is Dock D?",
+    options: ["First position", "Fourth position", "Third position", "Fifth position"],
+    correct: "Fourth position"
   },
   {
-    id: 64,
-    question: "What is 'Dyscalculia'?",
-    options: ["Difficulty with reading", "Difficulty with writing", "Difficulty with numbers", "Difficulty with speech"],
-    correct: "Difficulty with numbers"
+    id: 24,
+    question: "Starting from the office, you walk 3 blocks north, turn right and walk 4 blocks east, turn right again and walk 2 blocks south. How far are you from the office in a straight line?",
+    options: ["9 blocks", "5 blocks", "7 blocks", "6 blocks"],
+    correct: "5 blocks"
   },
   {
-    id: 65,
-    question: "In an essay, a 'Thesis Statement' usually appears in the:",
-    options: ["Introduction", "Conclusion", "Body Paragraph", "Bibliography"],
-    correct: "Introduction"
+    id: 25,
+    question: "A shipping container measures 4m × 3m × 2m (L×W×H). You need to fit boxes that measure 1m × 1m × 1m. What is the maximum number of boxes that can fit?",
+    options: ["12 boxes", "18 boxes", "24 boxes", "20 boxes"],
+    correct: "24 boxes"
   },
   {
-    id: 66,
-    question: "Solve for x: 2(x - 3) = 10",
-    options: ["5", "8", "13", "7"],
-    correct: "8"
-  },
-  {
-    id: 67,
-    question: "What is the median of: 3, 5, 7, 12, 15?",
-    options: ["5", "7", "12", "8.4"],
-    correct: "7"
-  },
-  {
-    id: 68,
-    question: "If a student is 'Kinesthetic', they learn best by:",
-    options: ["Listening", "Looking", "Doing/Moving", "Reading"],
-    correct: "Doing/Moving"
-  },
-  {
-    id: 69,
-    question: "Which is the most reliable source for a research paper?",
-    options: ["A personal blog", "Wikipedia", "A peer-reviewed journal", "Social media"],
-    correct: "A peer-reviewed journal"
-  },
-  {
-    id: 70,
-    question: "What is 7 cubed (7^3)?",
-    options: ["49", "243", "343", "443"],
-    correct: "343"
-  },
-  {
-    id: 71,
-    question: "The word 'Precursor' means:",
-    options: ["Follower", "Forerunner", "Opponent", "Parallel"],
-    correct: "Forerunner"
-  },
-  {
-    id: 72,
-    question: "Complete: Book is to Chapter as Building is to:",
-    options: ["Room", "Brick", "City", "Window"],
-    correct: "Room"
-  },
-  {
-    id: 73,
-    question: "Which is a prime number between 40 and 50?",
-    options: ["43", "45", "49", "41 and 43"],
-    correct: "41 and 43"
-  },
-  {
-    id: 74,
-    question: "A student struggling with 'Phonemic Awareness' has trouble with:",
-    options: ["Handwriting", "Sound-letter relationships", "Mental math", "History dates"],
-    correct: "Sound-letter relationships"
-  },
-  {
-    id: 75,
-    question: "If 4x + 8 = 0, then x is:",
-    options: ["2", "-2", "0.5", "-0.5"],
-    correct: "-2"
-  },
-  {
-    id: 76,
-    question: "A 'Red Herring' is a logical fallacy that:",
-    options: ["Attacks the person", "Distracts from the main issue", "Circular logic", "Over-simplification"],
-    correct: "Distracts from the main issue"
-  },
-  {
-    id: 77,
-    question: "What is the sum of angles in a triangle?",
-    options: ["90°", "180°", "270°", "360°"],
-    correct: "180°"
-  },
-  {
-    id: 78,
-    question: "A 'mnemonic' is a tool used for:",
-    options: ["Measurement", "Memory", "Calculation", "Spelling"],
-    correct: "Memory"
-  },
-  {
-    id: 79,
-    question: "Which is a 'Proper Noun'?",
-    options: ["city", "London", "river", "mountain"],
-    correct: "London"
-  },
-  {
-    id: 80,
-    question: "If a tutor uses 'Positive Reinforcement', they are:",
-    options: ["Ignoring bad behavior", "Rewarding good behavior", "Punishing mistakes", "Being strict"],
-    correct: "Rewarding good behavior"
-  },
-  {
-    id: 81,
-    question: "What is 1,000 divided by 0.1?",
-    options: ["100", "1,000", "10,000", "10"],
-    correct: "10,000"
-  },
-  {
-    id: 82,
-    question: "Solve: 5! (5 factorial)",
-    options: ["25", "60", "120", "150"],
-    correct: "120"
-  },
-  {
-    id: 83,
-    question: "Which suffix means 'the study of'?",
-    options: ["-ism", "-logy", "-ist", "-able"],
-    correct: "-logy"
-  },
-  {
-    id: 84,
-    question: "A student is 'Auditory'. They learn best by:",
-    options: ["Seeing charts", "Drawing", "Listening to lectures", "Physical activity"],
-    correct: "Listening to lectures"
-  },
-  {
-    id: 85,
-    question: "What is the 'Hypotenuse' of a triangle with legs 3 and 4?",
-    options: ["5", "6", "7", "25"],
-    correct: "5"
-  },
-  {
-    id: 86,
-    question: "In the sentence 'She ran quickly,' what part of speech is 'quickly'?",
-    options: ["Adjective", "Adverb", "Noun", "Verb"],
-    correct: "Adverb"
-  },
-  {
-    id: 87,
-    question: "A student gets 18 out of 24 correct. What is their percentage?",
-    options: ["65%", "70%", "75%", "80%"],
-    correct: "75%"
-  },
-  {
-    id: 88,
-    question: "The 'Mean' of a data set is also known as the:",
-    options: ["Middle", "Most frequent", "Average", "Range"],
-    correct: "Average"
-  },
-  {
-    id: 89,
-    question: "What is the perimeter of a rectangle with length 10 and width 5?",
-    options: ["15", "30", "50", "25"],
-    correct: "30"
-  },
-  {
-    id: 90,
-    question: "Which is an example of an 'Alliteration'?",
-    options: ["Cold fire", "Big blue boat", "Smart as an owl", "Run like the wind"],
-    correct: "Big blue boat"
-  },
-  {
-    id: 91,
-    question: "A tutor notices a student is 'stalling'. The best response is:",
-    options: ["Wait silently", "Provide the answer", "Break the task into smaller steps", "End the session"],
-    correct: "Break the task into smaller steps"
-  },
-  {
-    id: 92,
-    question: "If x/3 = 12, then x =",
-    options: ["4", "9", "36", "15"],
-    correct: "36"
-  },
-  {
-    id: 93,
-    question: "Which word is a 'Pronoun'?",
-    options: ["He", "Quickly", "Apple", "Very"],
-    correct: "He"
-  },
-  {
-    id: 94,
-    question: "How many degrees are in a right angle?",
-    options: ["45°", "90°", "180°", "360°"],
-    correct: "90°"
-  },
-  {
-    id: 95,
-    question: "What is the main purpose of a 'Diagnostic Test'?",
-    options: ["Final grading", "Identifying strengths/weaknesses", "Discipline", "Competition"],
-    correct: "Identifying strengths/weaknesses"
-  },
-  {
-    id: 96,
-    question: "Which is a 'Compound Sentence'?",
-    options: ["I like cats.", "I like cats and dogs.", "I like cats, but I also like dogs.", "Cats are nice."],
-    correct: "I like cats, but I also like dogs."
-  },
-  {
-    id: 97,
-    question: "What is 0.5 * 0.5?",
-    options: ["1.0", "0.25", "0.50", "0.05"],
-    correct: "0.25"
-  },
-  {
-    id: 98,
-    question: "A 'Hyperbole' is an:",
-    options: ["Understatement", "Exaggeration", "Comparison", "Sound word"],
-    correct: "Exaggeration"
-  },
-  {
-    id: 99,
-    question: "The area of a square is 64. What is the length of one side?",
-    options: ["4", "8", "16", "32"],
-    correct: "8"
-  },
-  {
-    id: 100,
-    question: "In pedagogy, 'ZPD' stands for Zone of ______ Development.",
-    options: ["Primary", "Practical", "Proximal", "Private"],
-    correct: "Proximal"
+    id: 26,
+    question: "An office has 4 workstations arranged in a square. Sarah sits opposite to John. Mary sits to the right of John. Where does Tom sit?",
+    options: ["To the left of John", "Next to Sarah", "Opposite to Mary", "Cannot be determined"],
+    correct: "To the left of John"
   }
 ];

@@ -23,7 +23,7 @@ export default function TestApp() {
   const [violations, setViolations] = useState(0);
 
   // REPLACE WITH YOUR GOOGLE SCRIPT URL
-  const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbx6c-iOse_Vjg9NArN5YS5vUtU_zUbtpg8ZuZ24l1DfVCf1hwdaMZa9WVLINbqRbVNcVg/exec';
+  const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxW8p7N9Om_rM-mp0dnVb12KBvbeAM4tULD-qnSI6QjFZDkyRpqhUrJq9vc5oHKJQc0_w/exec';
 
   // --- TIMER & ANTI-CHEAT ---
   useEffect(() => {

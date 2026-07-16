@@ -19,7 +19,7 @@ export default function TestApp() {
   const [activeQuestions, setActiveQuestions] = useState([]);
   const [currentQ, setCurrentQ] = useState(0);
   const [answers, setAnswers] = useState({});
-  const [timeLeft, setTimeLeft] = useState(900); // 15 MINUTES (900 seconds)
+  const [timeLeft, setTimeLeft] = useState(600); // 10 MINUTES (600 seconds)
   const [violations, setViolations] = useState(0);
 
   // --- REFS (Crucial for fixing the "Missing Score on Auto-Submit" bug) ---
@@ -179,7 +179,7 @@ export default function TestApp() {
       <div className="bg-white p-8 rounded-xl shadow-lg w-full max-w-lg">
         <h2 className="text-2xl font-bold mb-4">Test Instructions</h2>
         <ul className="space-y-3 mb-8 text-gray-600">
-          <li>• <strong>Duration:</strong> 15 minutes total.</li>
+          <li>• <strong>Duration:</strong> 10 minutes total.</li>
           <li>• <strong>Questions:</strong> 20 randomized problems.</li>
           <li>• <strong>Cheating:</strong> Tab switching, copying, and right-click are disabled.</li>
           <li>• <strong>Submission:</strong> Results are sent automatically when time ends.</li>

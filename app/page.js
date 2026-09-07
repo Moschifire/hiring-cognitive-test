@@ -148,7 +148,7 @@ export default function TestApp() {
     <div className="flex items-center justify-center min-h-screen bg-gray-50 p-4 text-black">
       <div className="bg-white p-8 rounded-xl shadow-lg w-full max-w-md">
         <h1 className="text-3xl font-bold mb-2 text-blue-600">Cognitive Test</h1>
-        <p className="text-gray-500 mb-6">Tutoring Applicant Assessment</p>
+        <p className="text-gray-500 mb-6">Candidate Assessment</p>
         <div className="space-y-4">
           <input
             className="w-full p-4 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none"
